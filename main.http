@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flower Festival</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Font for extra style -->
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/event.jpg" alt="Flower Festival Poster">
+    <h1>Flower Festival</h1>
+  </header>
+
+  <p class="intro">🌸 Join us for our first annual festival full of fun, food, and flowers! 🌸</p>
+  <hr>
+
+  <main>
+    <section>
+      <h2>Festival Highlights</h2>
+      <ul>
+        <li>🎶 Music & Dancing</li>
+        <li>🎲 Games</li>
+        <li>📖 Storytelling</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Food Trucks</h2>
+      <ul>
+        <li>🍔 Burgers</li>
+        <li>🍕 Rock n Roll Foods</li>
+        <li>🔥 Barbecue</li>
+      </ul>
+    </section>
+  </main>
+
+  <hr>
+  <footer>
+    <address>
+      📍 Central Park, Main Stage <br>
+      📅 August 25, 2025 <br>
+      📧 flowerfest@example.com
+    </address>
+  </footer>
+</body>
+</html>
